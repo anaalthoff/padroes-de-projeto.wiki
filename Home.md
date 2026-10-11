@@ -83,7 +83,9 @@ No Rastreio de Pedidos:
 
 ### 4.3 Diagrama de classes
 
-O diagrama de classes encontra-se no arquivo [`(https://github.com/anaalthoff/padroes-de-projeto/blob/master/docs/diagrama-classes.puml)`](diagrama-classes.puml), escrito em PlantUML. Nele, as classes estão coloridas de acordo com o papel que desempenham no padrão (veja a legenda do diagrama).
+O diagrama de classes é escrito em PlantUML. Nele, as classes estão coloridas de acordo com o papel que desempenham no padrão (veja a legenda do diagrama).
+
+<img width="683" height="822" alt="image" src="https://github.com/user-attachments/assets/1ca660e3-d75b-4253-84b7-765427326db4" />
 
 Os pontos principais do diagrama são:
 
